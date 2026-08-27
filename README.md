@@ -1,16 +1,32 @@
-## Hi there 👋
+<img width="1536" height="1024" alt="ChatGPT Image Aug 27, 2026, 01_18_44 PM" src="https://github.com/user-attachments/assets/73489945-cdcc-4010-9f9a-f86e91b85385" />
 
-<!--
-**Srinjoy-Das/Srinjoy-Das** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+Hi 👋 I'm Srinjoy Das
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Full-Stack Developer focused on building modern web applications
+with TypeScript, JavaScript, Node.js, React, React Native and Next.js.
+
+Currently:
+→ Building full-stack projects
+→ Learning Docker & Kubernetes
+→ Exploring AI/LLMs
+→ Looking for software engineering opportunities
+
+## Skills
+Languages:
+JavaScript TypeScript Java Python
+Frontend:
+React Next.js HTML CSS
+Backend:
+Node.js Express
+Databases:
+MongoDB MySQL
+
+## 🌱 Currently Learning
+- Docker & Kubernetes
+- AWS
+- System Design
+- Advanced Node.js
+- AI / LLM applications
+
+- 
