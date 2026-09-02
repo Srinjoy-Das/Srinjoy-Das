@@ -164,7 +164,25 @@ technologies, and solving real-world problems through software.
 
 ## 💻 Featured Projects
 
-> Replace the examples below with your **real projects**.
+### DiabetesAI
+
+**End-to-end diabetes risk prediction web application using Gradient Boosting, FastAPI, and Next.js.
+
+```text
+Tech:
+React • Node.js • Python • TypeScript
+```
+
+<a href="https://github.com/Srinjoy-Das/DiabetesAI">
+  <img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="https://diabetesai-predictor.netlify.app/">
+  <img src="https://img.shields.io/badge/Live%20Demo-00E5FF?style=for-the-badge&logo=vercel&logoColor=black" />
+</a>
+
+---
+
 
 ### 🧠 SynapseCV
 
